@@ -1,0 +1,6 @@
+{
+  "name": "DS Dr. Shastri Diagnostic (DSD) PWA",
+  "description": "Book diagnostic tests, home sample collection, AI prescription analysis, and digital health reports with DS Dr. Shastri Diagnostic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

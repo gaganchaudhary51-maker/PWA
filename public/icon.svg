@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="dsdBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#c2410c"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="120" fill="#0f172a"/>
+  <path d="M256 44 L444 108 V246 C444 366 362 444 256 476 C150 444 68 366 68 246 V108 L256 44 Z" fill="url(#dsdBg)"/>
+  <path d="M256 80 L408 132 V246 C408 345 342 409 256 436 C170 409 104 345 104 246 V132 L256 80 Z" fill="#0f172a"/>
+  <path d="M256 130 V198 M222 164 H290" stroke="#fb923c" stroke-width="20" stroke-linecap="round"/>
+  <path d="M126 282 H182 L208 228 L240 344 L274 188 L302 308 L326 282 H386" fill="none" stroke="#10b981" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="256" y="395" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="800" font-size="56" fill="#ffffff" text-anchor="middle" letter-spacing="10">DSD</text>
+</svg>
